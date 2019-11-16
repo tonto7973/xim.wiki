@@ -1,8 +1,6 @@
-# Xim Http Api Simulator
-
 _`Xim.Simulators.Api`_
 
-A HTTP Api Simulator that can help you test your code in isolation, before it speaks to real Http Apis. Simulator runs in memory using `Microsoft.AspNetCore.Server.Kestrel` and thus does not rely on http.sys.
+A HTTP Api Simulator that can help you test your code in isolation, before it speaks to real HTTP Apis. Simulator runs in memory using `Microsoft.AspNetCore.Server.Kestrel` and thus does not rely on http.sys.
 
 * * *
 

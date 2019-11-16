@@ -1,5 +1,3 @@
-# Xim Simulators
-
 Xim is a suite of simulators that can help you test your code in isolation before it reaches production. Xim is designed to use fluent language and structured approach, so writing your simulation is easy and intuitive.
 
 ## Features
