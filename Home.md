@@ -16,10 +16,9 @@ Xim supports secure connections using SSL certificate.
 
 ## Suported platforms
 
-* [.NET Standard 2.0](https://github.com/dotnet/standard/blob/master/docs/versions/netstandard2.0.md) *
-
-_* See the [implementation support](https://docs.microsoft.com/en-us/dotnet/standard/net-standard)._
+* [.NET Standard 2.0](https://github.com/dotnet/standard/blob/master/docs/versions/netstandard2.0.md) - _See the [implementation support](https://docs.microsoft.com/en-us/dotnet/standard/net-standard)._
 
 ## Documentation
 
- - [Http Api Simulator](./Xim-Http-Api-Simulator.md)
+ - [HTTP Api Simulator](./Xim-Http-Api-Simulator)
+ - [AMQP Service Bus Simulator](./Xim-Amqp-Service-Bus-Simulator)
