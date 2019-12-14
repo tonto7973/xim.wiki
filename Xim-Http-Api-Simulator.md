@@ -96,13 +96,23 @@ The default handler returns 404 Not Found. If you wish to change the default han
 
 ## Starting and Stopping Simulator
 
-Call `ISimulator.StartAsync()` or `ISimulator.StopAsync()` to start or stop the api simulator host. The simulator will run on the port specified by `SetPort(int)` method or on a random port if `0` is used. You can get the actual port the simulator is running on by querying the `IApiSimulator.Port` property.
+Call `ISimulator.StartAsync()` and `ISimulator.StopAsync()` to start and stop the api simulator host asynchronously. The simulator will run on the port specified by `SetPort(int)` method or on a random port if `0` is used. You can get the actual port the simulator is running on by querying the `IApiSimulator.Port` property.
 
 ```csharp
 await simulator.StartAsync();
 // ... test your code ...
 await simulator.StopAsync();
 ```
+
+_Note: Calling `StopAsync()` will try to gracefully stop the simulator. This operation can take up to 5 seconds._
+
+Call `ISimulator.Abort()` to abort the running simulator (synchronously).
+
+```csharp
+simulator.Abort();
+```
+
+_Note: This operation can take up to 1 second._
 
 * * *
 

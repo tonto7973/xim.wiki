@@ -65,12 +65,18 @@ builder
 
 ## Starting and Stopping Simulator
 
-Call `ISimulator.StartAsync()` or `ISimulator.StopAsync()` to start or stop the service bus simulator host. The simulator will run on the port specified by `SetPort(int)` method or, if `0` is used, on one of the default ports - secure `5671`, or non-secure `5672`. If the default ports are already taken, the simulator will try to use a random port. You can get the actual port the simulator is running on by querying the `IApiSimulator.Port` property.
+Call `ISimulator.StartAsync()` and `ISimulator.StopAsync()` to start and stop the service bus simulator host. The simulator will run on the port specified by `SetPort(int)` method or, if `0` is used, on one of the default ports - secure `5671`, or non-secure `5672`. If the default ports are already taken, the simulator will try to use a random port. You can get the actual port the simulator is running on by querying the `IApiSimulator.Port` property.
 
 ```csharp
 await simulator.StartAsync();
 // ... test your code ...
 await simulator.StopAsync();
+```
+
+Call `ISimulator.Abort()` to abort the running simulator (synchronously).
+
+```csharp
+simulator.Abort();
 ```
 
 * * *
