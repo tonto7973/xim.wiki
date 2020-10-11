@@ -144,7 +144,7 @@ string IApiSimulator.Location  // the full url of the simulator in the form of h
 You can retrieve the list of all received api calls during simulator run using:
 
 ```csharp
-IEnumerable<ApiCall> IApiSimulator.ReceivedApiCalls
+IReadOnlyList<ApiCall> IApiSimulator.ReceivedApiCalls
 ```
 
 _Note: `ReceivedApiCalls` property is cleared every time the Api simulator starts._
